@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi 👋 I'm Mohammed Shoaib
 
-<!--
-**shoaib-03/shoaib-03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student  
+💻 Interested in AI, Machine Learning, and Web Development  
+🚀 Building real-world projects to gain industry experience  
+🎯 Actively looking for internships
 
-Here are some ideas to get you started:
+### 🛠️ Skills
+- Python, Machine Learning
+- Data Analysis (Pandas, NumPy, Matplotlib)
+- SQL, Git & GitHub
+- React (Basics)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Projects
+- 🔹 AI / ML Project
+- 🔹 Data Analysis Project
+- 🔹 Web Application
+
+### 📫 Connect with Me
+- LinkedIn: https://linkedin.com/in/Mohammed-Shoaib04
+- GitHub: https://github.com/shoaib-03
